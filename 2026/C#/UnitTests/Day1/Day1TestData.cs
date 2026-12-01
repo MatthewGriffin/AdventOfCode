@@ -1,8 +1,8 @@
-﻿namespace Day1Tests
+﻿namespace AdventOfCode.Tests.Day1
 {
     internal class Day1TestData
     {
-        internal static readonly int[] numbers = [
+        internal static readonly int[] Numbers = [
             57
             ,57
             ,55

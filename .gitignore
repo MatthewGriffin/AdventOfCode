@@ -361,3 +361,10 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Rust build output
+**/target/
+
+# Advent of Code puzzle inputs (personal, not to be shared publicly).
+# Only the year-level folder (e.g. 2026/input/), so code folders named Input aren't caught.
+/*/input/
